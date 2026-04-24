@@ -1,0 +1,21 @@
+{
+  "inputPath": "examples/sample-good.bin",
+  "outputPath": "examples/sample-bad.bin",
+  "inputSize": 256,
+  "outputSize": 256,
+  "inputSha256": "40aff2e9d2d8922e47afd4648e6967497158785fbd1da870e7110266bf944880",
+  "outputSha256": "db701b987463259065f3a6e935954b53eb2b996d127ffe026dcdcc4429c4872d",
+  "changedRanges": [
+    {
+      "offset": 16,
+      "length": 4,
+      "type": "overwrite"
+    },
+    {
+      "offset": 48,
+      "length": 8,
+      "type": "fill"
+    }
+  ],
+  "timestamp": "2026-04-24T06:07:27.358Z"
+}

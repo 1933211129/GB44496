@@ -1,0 +1,19 @@
+{
+  "name": "package-mutator",
+  "version": "1.0.0",
+  "description": "Binary package mutator for vehicle upgrade security testing",
+  "main": "src/cli.js",
+  "bin": {
+    "package-mutator": "./src/cli.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "generate-example": "node scripts/generate-sample.js"
+  },
+  "keywords": [
+    "binary",
+    "hex",
+    "mutator"
+  ],
+  "license": "MIT"
+}

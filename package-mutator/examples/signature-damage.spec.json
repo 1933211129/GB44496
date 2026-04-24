@@ -1,0 +1,15 @@
+{
+  "operations": [
+    {
+      "type": "overwrite",
+      "offset": 16,
+      "dataHex": "DEADBEEF"
+    },
+    {
+      "type": "fill",
+      "offset": 48,
+      "length": 8,
+      "byteHex": "00"
+    }
+  ]
+}

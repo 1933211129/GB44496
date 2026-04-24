@@ -1,0 +1,16 @@
+{
+  "operations": [
+    {
+      "type": "xor",
+      "offset": 64,
+      "length": 16,
+      "byteHex": "FF"
+    },
+    {
+      "type": "random",
+      "offset": 128,
+      "length": 16,
+      "seed": 42
+    }
+  ]
+}

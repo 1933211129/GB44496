@@ -1,0 +1,25 @@
+{
+  "ok": true,
+  "mode": "mock",
+  "command": [
+    "/opt/homebrew/bin/adb",
+    "devices"
+  ],
+  "exitCode": 0,
+  "stdout": "List of devices attached\n0123456789ABCDEF\tunauthorized\n\n",
+  "stderr": "",
+  "analysis": {
+    "deviceState": "unauthorized",
+    "passwordRequired": false,
+    "matchedSignals": [
+      "unauthorized"
+    ],
+    "devices": [
+      {
+        "serial": "0123456789ABCDEF",
+        "state": "unauthorized"
+      }
+    ]
+  },
+  "timestamp": "2026-04-24T02:54:54.147Z"
+}

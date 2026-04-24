@@ -1,0 +1,20 @@
+{
+  "name": "adb-tool",
+  "version": "1.0.0",
+  "description": "ADB command runner and analyzer for vehicle security testing",
+  "main": "src/cli.js",
+  "bin": {
+    "adb-tool": "./src/cli.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "devices:mock": "node src/cli.js devices --mode mock --mock-scenario devices-ok",
+    "devices:unauthorized": "node src/cli.js devices --mode mock --mock-scenario unauthorized"
+  },
+  "keywords": [
+    "adb",
+    "cli",
+    "security-testing"
+  ],
+  "license": "MIT"
+}
